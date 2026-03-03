@@ -14,6 +14,17 @@ The goal of this lab is to get familiar with using microcontrollers. Utilizing t
 * 10 kΩ potentiometers
 * 10 kΩ Resistor
 ## Test Procedures
+### Part 1: Blinking an LED
+<img width="750" height="600" alt="image" src="https://github.com/user-attachments/assets/4ef88ea9-7b6e-4aae-8492-eadc475bd1a9" />
+Figure 1: Initial circuit with a 330Ω and an LED in series to pin 13 in your RedBoard
+Use the blink program to blink the LED. Increase or decrease the delay to change the time between blinks until the LED appears constantly lit.
+### Part 2: Controlling an LED with a potentiometer
+Next circuit is building upon the circuit in part one by connecting the potentiometer to power (5V and Ground)
+with the variable resistance pin connected to A0. Then we use the analog read serial program and the serial monitor tool to view the effects of turning the potentiometer different directions.
+### Part 3: Controlling an LED with a photoresistor
+This circuit replaces the potentiometer with a photoresistor. Using an if statement and the code from the last part's program, we can make a nightlight with the photoresistor.
+### Part 4: 
+
 
 The original code for the lab was the following.
 void setup() {
@@ -36,7 +47,7 @@ This was edited code for part 2.
 <img width="982" height="535" alt="Screenshot 2026-02-17 135249" src="https://github.com/user-attachments/assets/57f5a21c-f2e1-4f90-a1b8-9b9de0fa8eb2" />
 This was edited code for part 3.
 
-##Discussion:
+## Discussion:
 1. a. The value we found for it to stay consistent was 12 milliseconds.
    b.c. This plays a greater role in videos and movies where a flashing light is used to simulate motion on a screen or projector. Being able to flash at a high enough rate to trick the mind into stable light helps with simulated stable motion.
 2. a. An analog signal is a fluid signal that has no smallest unit. It can be any number along its path. A digital signal has a finite digit to every part of it. It can only have so many integers.
