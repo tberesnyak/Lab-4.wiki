@@ -71,4 +71,7 @@ This was edited code for part 3.
    c. The serial monitor refresh rate goes from 0 to 1023.
 3. a. It quicking turns off while taking a second to turn off. This is because of how the code is set. The value given by the sensor controls the refresh rate. So when it is block is is a lower number leading to a delay while the code runs.
 4. a. A digital wave is shown on the oscilloscope. The peak seen on the oscilloscope is from parasitic capacitance.
-Conclusion: Most important things derived/learned from the lab and report (one or two paragraphs).
+
+## Conclusion:
+ This lab highlights the critical relationship between analog inputs and digital control systems. By transitioning from basic binary switching to PWM, we demonstrated how microcontrollers simulate variable output levels, such as LED brightness, through high-speed digital oscillations. Furthermore, identifying the 12ms threshold for the Persistence of Vision confirms that smooth, "analog-like" behavior in modern electronics is often a digital illusion created by timing and frequency. This experiment successfully provided a foundational understanding of how embedded systems bridge the gap between continuous real-world signals and discrete computational logic.
+
