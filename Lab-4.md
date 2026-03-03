@@ -14,13 +14,7 @@ The goal of this lab is to get familiar with using microcontrollers. Utilizing t
 * 10 kΩ potentiometers
 * 10 kΩ Resistor
 ## Test Procedures
-# Lab-4
-Lab 4 Microcontroller
-Tom Beresnyak and Pat Faust
-3/2/2026
-Introduction or Summary:
-In this lab we used the RedBoard and Arduino IDE to control a LED. This was done inturn to demonstrate a comparing circuit and a PWM. Inturn we saw how a timer, comparing circuit, and PWM can be used to simulate different percived voltages which led to flashing or persistance in the LED. 
-Methods/Tests: Engineering documentation necessary to repeat the project. Should include:
+
 The original code for the lab was the following.
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
