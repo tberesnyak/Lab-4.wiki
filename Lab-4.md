@@ -16,6 +16,7 @@ The goal of this lab is to get familiar with using microcontrollers. Utilizing t
 ## Test Procedures
 ### Part 1: Blinking an LED
 <img width="750" height="600" alt="image" src="https://github.com/user-attachments/assets/4ef88ea9-7b6e-4aae-8492-eadc475bd1a9" />
+
 Figure 1: Initial circuit with a 330Ω and an LED in series to pin 13 in your RedBoard
 
 Use the blink program to blink the LED. Increase or decrease the delay to change the time between blinks until the LED appears constantly lit.
@@ -30,7 +31,14 @@ with the variable resistance pin connected to A0. Then we use the analog read se
 This circuit replaces the potentiometer with a photoresistor. Using an if statement and the code from the last part's program, we can make a nightlight with the photoresistor.
 
 ### Part 4: 
+<img width="750" height="600" alt="image" src="https://github.com/user-attachments/assets/18d296ac-1ade-480d-9f2a-70d03bac58ad" />
 
+Figure 2: Circuit with LED set up to a PWM capable pin
+
+Read the voltage from the potentiometer and map the voltage value,from 0 to 1023, to a value from 0 to
+255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped
+value to the LED pin using the function analogWrite(pin, mappedvalue).
+# Results
 
 The original code for the lab was the following.
 void setup() {
@@ -45,11 +53,13 @@ void loop() {
   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
   delay(1000);                      // wait for a second
 }
-##Results:
+
 <img width="280" height="240" alt="Lab 4" src="https://github.com/user-attachments/assets/3ace38d1-3269-4a5d-a506-9ec1fcfabf28" />
 These were values given out by the light sensor.
 <img width="1284" height="955" alt="Screenshot 2026-02-17 130213" src="https://github.com/user-attachments/assets/f29e9e86-9bb2-4278-a70e-0ab381ae6868" />
+
 This was edited code for part 2.
+
 <img width="982" height="535" alt="Screenshot 2026-02-17 135249" src="https://github.com/user-attachments/assets/57f5a21c-f2e1-4f90-a1b8-9b9de0fa8eb2" />
 This was edited code for part 3.
 
